@@ -44,6 +44,7 @@ Open `index.html` in a browser. Nothing needs to be installed.
 - CSS variables for the colours (at the top of `style.css`)
 - Media queries so it works on tablets and phones
 - `data-` attributes and a small script for the category filter
+- AI's help has been used to make the documentation.
 
 ## Changing things
 
