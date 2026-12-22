@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayNest - Find places to stay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#">staynest</a>
+
+    <div class="pill">
+      <button class="pill-seg" type="button">Anywhere</button>
+      <button class="pill-seg" type="button">Any week</button>
+      <button class="pill-seg muted" type="button">Add guests</button>
+      <button class="pill-go" type="button">Go</button>
+    </div>
+
+    <nav class="header-right">
+      <a href="#">Host your home</a>
+      <button class="menu-btn" type="button" aria-label="Menu">
+        <span class="bars"></span>
+        <span class="avatar">S</span>
+      </button>
+    </nav>
+  </header>
+
+  <section class="panel">
+    <form class="panel-grid" onsubmit="return false">
+      <div class="p-field">
+        <label for="where">Where</label>
+        <input id="where" type="text" placeholder="Search destinations">
+      </div>
+      <div class="p-field">
+        <label for="in">Check in</label>
+        <input id="in" type="date">
+      </div>
+      <div class="p-field">
+        <label for="out">Check out</label>
+        <input id="out" type="date">
+      </div>
+      <div class="p-field">
+        <label for="guests">Who</label>
+        <select id="guests">
+          <option>1 guest</option>
+          <option>2 guests</option>
+          <option>3 guests</option>
+          <option>4+ guests</option>
+        </select>
+      </div>
+      <button class="search-btn" type="button">Search</button>
+    </form>
+  </section>
+
+  <div class="cats">
+    <button class="cat active" data-filter="all" type="button">All</button>
+    <button class="cat" data-filter="beach" type="button">Beachfront</button>
+    <button class="cat" data-filter="mountain" type="button">Mountain</button>
+    <button class="cat" data-filter="cabin" type="button">Cabins</button>
+    <button class="cat" data-filter="pool" type="button">Pools</button>
+    <button class="cat" data-filter="heritage" type="button">Heritage</button>
+    <button class="cat" data-filter="farm" type="button">Farms</button>
+    <button class="cat" data-filter="city" type="button">City</button>
+    <button class="cat" data-filter="camp" type="button">Camping</button>
+  </div>
+
+  <main class="listings">
+
+    <article class="card" data-type="beach">
+      <div class="photo p1"><button class="heart" aria-label="Save">&#9825;</button><span class="badge">Guest favourite</span></div>
+      <div class="info">
+        <div class="row"><h3>Candolim, Goa</h3><span>4.92 &#9733;</span></div>
+        <p class="sub">Beach villa with private pool</p>
+        <p class="sub">12-17 Jan</p>
+        <p class="price"><b>Rs. 8,400</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="mountain">
+      <div class="photo p2"><button class="heart" aria-label="Save">&#9825;</button></div>
+      <div class="info">
+        <div class="row"><h3>Manali, Himachal Pradesh</h3><span>4.85 &#9733;</span></div>
+        <p class="sub">Wooden cottage with snow view</p>
+        <p class="sub">3-8 Feb</p>
+        <p class="price"><b>Rs. 5,200</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="heritage">
+      <div class="photo p3"><button class="heart" aria-label="Save">&#9825;</button><span class="badge">Guest favourite</span></div>
+      <div class="info">
+        <div class="row"><h3>Jaipur, Rajasthan</h3><span>4.97 &#9733;</span></div>
+        <p class="sub">Old haveli with a courtyard</p>
+        <p class="sub">20-25 Jan</p>
+        <p class="price"><b>Rs. 6,900</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="cabin">
+      <div class="photo p4"><button class="heart" aria-label="Save">&#9825;</button></div>
+      <div class="info">
+        <div class="row"><h3>Munnar, Kerala</h3><span>4.89 &#9733;</span></div>
+        <p class="sub">Cabin in a tea estate</p>
+        <p class="sub">8-13 Mar</p>
+        <p class="price"><b>Rs. 4,600</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="city">
+      <div class="photo p5"><button class="heart" aria-label="Save">&#9825;</button></div>
+      <div class="info">
+        <div class="row"><h3>Bandra, Mumbai</h3><span>4.78 &#9733;</span></div>
+        <p class="sub">Studio flat facing the sea</p>
+        <p class="sub">1-4 Feb</p>
+        <p class="price"><b>Rs. 7,100</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="pool">
+      <div class="photo p6"><button class="heart" aria-label="Save">&#9825;</button><span class="badge">Guest favourite</span></div>
+      <div class="info">
+        <div class="row"><h3>Udaipur, Rajasthan</h3><span>4.95 &#9733;</span></div>
+        <p class="sub">Lake view room, infinity pool</p>
+        <p class="sub">15-19 Feb</p>
+        <p class="price"><b>Rs. 9,800</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="farm">
+      <div class="photo p7"><button class="heart" aria-label="Save">&#9825;</button></div>
+      <div class="info">
+        <div class="row"><h3>Kasauli, Himachal Pradesh</h3><span>4.81 &#9733;</span></div>
+        <p class="sub">Farmstay in an apple orchard</p>
+        <p class="sub">10-14 Dec</p>
+        <p class="price"><b>Rs. 3,800</b> night</p>
+      </div>
+    </article>
+
+    <article class="card" data-type="camp">
+      <div class="photo p8"><button class="heart" aria-label="Save">&#9825;</button></div>
+      <div class="info">
+        <div class="row"><h3>Rishikesh, Uttarakhand</h3><span>4.74 &#9733;</span></div>
+        <p class="sub">Tent by the river</p>
+        <p class="sub">5-7 Jan</p>
+        <p class="price"><b>Rs. 2,900</b> night</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-cols">
+      <div><h5>Support</h5><a href="#">Help Centre</a><a href="#">Cancellation</a><a href="#">Safety</a></div>
+      <div><h5>Hosting</h5><a href="#">List your home</a><a href="#">Resources</a><a href="#">Forum</a></div>
+      <div><h5>StayNest</h5><a href="#">Newsroom</a><a href="#">Careers</a><a href="#">Investors</a></div>
+    </div>
+    <p class="copy">College project. Not affiliated with Airbnb.</p>
+  </footer>
+</html>
